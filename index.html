@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Chariz Anne D. Bergontes | Nursing Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+  }
+
+  body {
+    background: linear-gradient(135deg, #e0f2fe, #eef2ff, #f0f9ff);
+    color: #1f2937;
+  }
+
+  /* HERO */
+  header {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+    padding: 20px;
+    background: radial-gradient(circle at top, #93c5fd, transparent 60%),
+                radial-gradient(circle at bottom, #c7d2fe, transparent 60%);
+  }
+
+  header h1 {
+    font-size: 3rem;
+    color: #1e3a8a;
+  }
+
+  header p {
+    margin-top: 10px;
+    font-size: 1.2rem;
+    color: #334155;
+    max-width: 700px;
+  }
+
+  .badge {
+    margin-top: 20px;
+    background: rgba(255,255,255,0.6);
+    padding: 8px 18px;
+    border-radius: 999px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.5);
+  }
+
+  /* NAV */
+  nav {
+    position: sticky;
+    top: 0;
+    background: rgba(255,255,255,0.7);
+    backdrop-filter: blur(12px);
+    padding: 15px;
+    text-align: center;
+    z-index: 1000;
+  }
+
+  nav a {
+    margin: 0 12px;
+    text-decoration: none;
+    font-weight: 600;
+    color: #1e3a8a;
+  }
+
+  nav a:hover {
+    color: #2563eb;
+  }
+
+  /* SECTIONS */
+  section {
+    max-width: 1000px;
+    margin: auto;
+    padding: 80px 20px;
+  }
+
+  h2 {
+    color: #1e3a8a;
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+    position: relative;
+  }
+
+  h2::after {
+    content: "";
+    width: 60px;
+    height: 4px;
+    background: #60a5fa;
+    position: absolute;
+    left: 0;
+    bottom: -8px;
+    border-radius: 10px;
+  }
+
+  /* CARD */
+  .card {
+    background: rgba(255,255,255,0.6);
+    backdrop-filter: blur(12px);
+    border-radius: 18px;
+    padding: 25px;
+    margin-top: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    transition: 0.3s;
+  }
+
+  .card:hover {
+    transform: translateY(-5px);
+  }
+
+  /* TAGS */
+  .tag {
+    display: inline-block;
+    background: #dbeafe;
+    color: #1e3a8a;
+    padding: 6px 12px;
+    margin: 5px;
+    border-radius: 999px;
+    font-size: 0.85rem;
+  }
+
+  /* FOOTER */
+  footer {
+    text-align: center;
+    padding: 30px;
+    background: #1e3a8a;
+    color: white;
+  }
+
+  @media (max-width: 600px) {
+    header h1 { font-size: 2.2rem; }
+  }
+
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Chariz Anne D. Bergontes</h1>
+  <p>
+    A 20-year-old nursing student dedicated to compassionate, patient-centered care and continuous learning in the healthcare field.
+  </p>
+  <div class="badge">BS Nursing | World Citi Colleges</div>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#education">Education</a>
+  <a href="#experience">Experience</a>
+  <a href="#skills">Skills</a>
+  <a href="#interests">Interests</a>
+</nav>
+
+<section id="about">
+  <h2>About Me</h2>
+  <div class="card">
+    I am <b>Chariz Anne D. Bergontes</b>, a 20-year-old nursing student born on <b>March 7, 2006</b>, and currently living in <b>Cainta</b>.
+
+    <br><br>
+
+    I am currently taking up <b>Bachelor of Science in Nursing</b> at <b>World Citi Colleges</b> from 2024 to 2028.
+
+    <br><br>
+
+    I am a passionate, hardworking, and dedicated student nurse who continuously strives to improve my knowledge, skills, and experience in the healthcare field. I believe nursing is not only about treating patients but also about compassion, empathy, patience, and care for people in need.
+  </div>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+
+  <div class="card">
+    <b>College</b><br>
+    World Citi Colleges (2024 – 2028)<br>
+    Bachelor of Science in Nursing
+  </div>
+
+  <div class="card">
+    <b>Senior High School</b><br>
+    STI Colleges (2022 – 2024)
+  </div>
+
+  <div class="card">
+    <b>Junior High School</b><br>
+    Juan Sumulong Memorial Junior College (2018 – 2022)
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Clinical Experience</h2>
+
+  <div class="card">
+    <b>World Citi Medical Center</b><br>
+    Student Nurse (January 2026 – May 2026)
+    <ul>
+      <li>Assisted healthcare staff in patient monitoring</li>
+      <li>Recorded vital signs</li>
+      <li>Supported patient care activities</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <b>Amang Rodriguez Memorial Medical Center</b><br>
+    Student Nurse (November 2025 – 2026)
+    <ul>
+      <li>Observed clinical procedures</li>
+      <li>Assisted in basic nursing care</li>
+      <li>Improved communication, teamwork, and professionalism</li>
+    </ul>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills & Qualities</h2>
+  <div class="card">
+    <span class="tag">Patient Care</span>
+    <span class="tag">Vital Signs Monitoring</span>
+    <span class="tag">Communication</span>
+    <span class="tag">Teamwork</span>
+    <span class="tag">Time Management</span>
+    <span class="tag">Compassion</span>
+    <span class="tag">Empathy</span>
+    <span class="tag">Adaptability</span>
+    <span class="tag">Responsibility</span>
+    <span class="tag">Hardworking</span>
+  </div>
+</section>
+
+<section id="interests">
+  <h2>Interests & Lifestyle</h2>
+  <div class="card">
+    In my free time, I enjoy watching K-dramas, playing online games, and reading Wattpad stories. These activities help me relax and maintain balance as a nursing student.
+
+    <br><br>
+
+    I also enjoy Filipino foods such as <b>adobo</b> and <b>sinigang</b>, and I love eating chocolates and mangoes. Simple joys like these keep me motivated, happy, and positive in my daily life.
+  </div>
+</section>
+
+<footer>
+  © 2026 Chariz Anne D. Bergontes | Nursing Portfolio
+</footer>
+
+</body>
+</html>
